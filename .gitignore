@@ -1,0 +1,4 @@
+__pycache__/
+.venv/
+api/local.settings.json
+.pytest_cache/

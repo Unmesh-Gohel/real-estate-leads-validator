@@ -1,0 +1,45 @@
+{
+  "name": "Automate client onboarding and reporting",
+  "currency": "USD",
+  "horizonYears": 3,
+  "discountRate": 0.10,
+  "monteCarloRuns": 5000,
+  "assumptions": "Team spends about 15 hours a week on manual onboarding, data entry and weekly client reports. Loaded labor cost is $35 per hour. Automation reaches full use after a short ramp-up.",
+  "economicImpact": { "enabled": true, "indirectMultiplier": 0.4, "inducedMultiplier": 0.25, "localSpendShare": 0.5 },
+  "alternatives": [
+    {
+      "id": "alt1",
+      "name": "Build automation ($5K workflow package)",
+      "items": [
+        { "label": "Build and setup", "type": "cost", "category": "financial", "low": 5000, "base": 5000, "high": 6500, "startYear": 0, "endYear": 0, "source": "Vendor quote, +30% scope buffer" },
+        { "label": "Software subscriptions", "type": "cost", "category": "financial", "low": 1200, "base": 1800, "high": 2400, "startYear": 1, "endYear": 3, "growth": 0.05, "source": "Zapier/Make + AI API pricing pages" },
+        { "label": "Maintenance and support", "type": "cost", "category": "operational", "low": 1000, "base": 1500, "high": 2500, "startYear": 1, "endYear": 3, "source": "Retainer estimate" },
+        { "label": "Team training time", "type": "cost", "category": "hr", "low": 300, "base": 600, "high": 1000, "startYear": 0, "endYear": 0, "source": "6 people x 3 hrs x $35" },
+        { "label": "Staff hours saved", "type": "benefit", "category": "operational", "low": 15000, "base": 25200, "high": 30000, "startYear": 1, "endYear": 3, "growth": 0.03, "rampYears": 1, "source": "Time log: 15 hrs/wk x 48 wks x $35" },
+        { "label": "Fewer errors and rework", "type": "benefit", "category": "operational", "low": 2000, "base": 4000, "high": 6000, "startYear": 1, "endYear": 3, "source": "Last 6 months of rework tickets" },
+        { "label": "Faster lead response (extra margin)", "type": "benefit", "category": "market", "low": 0, "base": 6000, "high": 15000, "startYear": 1, "endYear": 3, "rampYears": 1, "source": "CRM: response time vs close rate" },
+        { "label": "Lower turnover from less grunt work", "type": "benefit", "category": "hr", "low": 0, "base": 2000, "high": 5000, "startYear": 1, "endYear": 3, "source": "" }
+      ],
+      "qualitative": [
+        { "factor": "Client experience", "weight": 3, "score": 4 },
+        { "factor": "Team morale", "weight": 2, "score": 4 },
+        { "factor": "Vendor lock-in risk", "weight": 1, "score": 3 }
+      ]
+    },
+    {
+      "id": "alt2",
+      "name": "Hire a part-time ops assistant",
+      "items": [
+        { "label": "Recruiting and onboarding", "type": "cost", "category": "hr", "low": 1500, "base": 2500, "high": 4000, "startYear": 0, "endYear": 0, "source": "Job board + 20 hrs manager time" },
+        { "label": "Salary and overhead", "type": "cost", "category": "hr", "low": 22000, "base": 24000, "high": 27000, "startYear": 1, "endYear": 3, "growth": 0.03, "source": "Local market rate, 20 hrs/wk" },
+        { "label": "Staff hours freed", "type": "benefit", "category": "operational", "low": 18000, "base": 24000, "high": 26000, "startYear": 1, "endYear": 3, "growth": 0.03, "rampYears": 1, "source": "Same time log" },
+        { "label": "Fewer errors", "type": "benefit", "category": "operational", "low": 0, "base": 1000, "high": 2000, "startYear": 1, "endYear": 3, "source": "" }
+      ],
+      "qualitative": [
+        { "factor": "Client experience", "weight": 3, "score": 3 },
+        { "factor": "Team morale", "weight": 2, "score": 3 },
+        { "factor": "Key-person risk", "weight": 1, "score": 2 }
+      ]
+    }
+  ]
+}

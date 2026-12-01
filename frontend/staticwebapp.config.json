@@ -1,0 +1,11 @@
+{
+  "platform": { "apiRuntime": "python:3.11" },
+  "navigationFallback": { "rewrite": "/index.html", "exclude": ["/samples/*", "/*.{css,js,json,png,svg,ico}"] },
+  "routes": [
+    { "route": "/api/*", "allowedRoles": ["anonymous"] }
+  ],
+  "globalHeaders": {
+    "X-Content-Type-Options": "nosniff",
+    "Referrer-Policy": "strict-origin-when-cross-origin"
+  }
+}

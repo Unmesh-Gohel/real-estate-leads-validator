@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cost Benefit Analyzer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">CBA</span>
+      <div>
+        <h1>Cost Benefit Analyzer</h1>
+        <p class="muted">NPV, ROI, risk and impact in one place</p>
+      </div>
+    </div>
+    <nav class="toolbar" aria-label="Tools">
+      <a class="navlink active" href="index.html" aria-current="page">Cost Benefit</a>
+      <a class="navlink" href="leads.html">Buyer Leads</a>
+    </nav>
+    <div class="toolbar">
+      <select id="templatePicker" aria-label="Start from a template">
+        <option value="">Start from a template...</option>
+        <option value="automation-roi">Automation project ROI</option>
+        <option value="patient-system">Patient system (document example)</option>
+        <option value="blank">Blank analysis</option>
+      </select>
+      <button id="btnSaved" class="ghost" hidden>Saved</button>
+      <button id="btnSave" class="ghost" hidden>Save</button>
+      <button id="btnExport" class="ghost">Export JSON</button>
+      <label class="ghost filebtn">Import<input type="file" id="fileImport" accept="application/json" hidden /></label>
+    </div>
+  </header>
+
+  <main>
+    <!-- STEP 1: SETUP -->
+    <section class="card" id="setup">
+      <div class="card-head">
+        <h2><span class="step">1</span> Define the decision</h2>
+      </div>
+      <div class="grid g4">
+        <label class="span2">Decision name<input id="name" type="text" /></label>
+        <label>Currency<input id="currency" type="text" maxlength="3" value="USD" /></label>
+        <label>Years to analyze<input id="horizon" type="number" min="1" max="30" value="3" /></label>
+        <label>Discount rate %<input id="rate" type="number" step="0.5" value="10" />
+          <small>Your cost of money or hurdle rate</small></label>
+        <label>Simulations<input id="runs" type="number" min="100" max="20000" step="500" value="5000" />
+          <small>Monte Carlo runs</small></label>
+        <label class="span2">Assumptions<textarea id="assumptions" rows="2" placeholder="Write down what you are assuming. It makes the analysis easy to check later."></textarea></label>
+      </div>
+      <details class="eco">
+        <summary>Economic impact settings (direct, indirect, induced)</summary>
+        <div class="grid g4">
+          <label class="check"><input id="ecoOn" type="checkbox" checked /> Include economic impact</label>
+          <label>Share of spend to local suppliers<input id="ecoLocal" type="number" step="0.05" min="0" max="1" value="0.5" /></label>
+          <label>Indirect multiplier<input id="ecoIndirect" type="number" step="0.05" value="0.4" /><small>Supplier and partner effect</small></label>
+          <label>Induced multiplier<input id="ecoInduced" type="number" step="0.05" value="0.25" /><small>Wider spending effect</small></label>
+        </div>
+      </details>
+    </section>
+
+    <!-- STEP 2: ALTERNATIVES -->
+    <section class="card" id="alts">
+      <div class="card-head">
+        <h2><span class="step">2</span> List the options, costs and benefits</h2>
+        <button id="btnAddAlt" class="ghost">+ Add option</button>
+      </div>
+      <p class="muted small">Give a low, likely and high number for each line. Ranges beat single guesses. Note where each number comes from.</p>
+      <div class="tabs" id="altTabs" role="tablist"></div>
+      <div id="altEditor"></div>
+    </section>
+
+    <div class="runbar">
+      <span id="status" class="muted" role="status"></span>
+      <button id="btnRun" class="primary">Run analysis</button>
+    </div>
+
+    <!-- STEP 3: RESULTS -->
+    <section id="results" hidden>
+      <div class="card verdict-card" id="recommendation"></div>
+
+      <div class="card">
+        <div class="card-head"><h2><span class="step">3</span> Compare the options</h2></div>
+        <div class="table-wrap"><table id="compareTable" class="data"></table></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h2>Deep dive</h2>
+          <select id="detailPicker" aria-label="Pick an option"></select>
+        </div>
+        <div class="kpis" id="kpis"></div>
+
+        <div class="grid g2 charts">
+          <figure><figcaption>Cash flow by year</figcaption><div class="chartbox"><canvas id="chCash"></canvas></div></figure>
+          <figure><figcaption>Worst, base and best case NPV</figcaption><div class="chartbox"><canvas id="chScen"></canvas></div></figure>
+          <figure><figcaption>What moves the result most (sensitivity)</figcaption><div class="chartbox tall"><canvas id="chTornado"></canvas></div></figure>
+          <figure><figcaption id="mcCaption">Monte Carlo: range of possible NPVs</figcaption><div class="chartbox tall"><canvas id="chMC"></canvas></div></figure>
+        </div>
+
+        <div class="grid g2">
+          <div class="panel" id="ecoPanel"></div>
+          <div class="panel" id="dqPanel"></div>
+        </div>
+        <div class="grid g2">
+          <div class="panel" id="qualPanel"></div>
+          <div class="panel" id="reviewPanel"></div>
+        </div>
+
+        <details class="yearly"><summary>Year by year table</summary><div class="table-wrap"><table id="yearTable" class="data"></table></div></details>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h2>Executive summary</h2>
+          <div class="toolbar">
+            <button id="btnSummary" class="ghost">Write summary</button>
+            <button id="btnPrint" class="ghost">Print / PDF</button>
+          </div>
+        </div>
+        <div id="summary" class="summary muted">Click "Write summary" for a plain-English decision memo.</div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="savedDialog">
+    <form method="dialog">
+      <h3>Saved analyses</h3>
+      <ul id="savedList"></ul>
+      <button class="ghost">Close</button>
+    </form>
+  </dialog>
+
+  <footer class="muted small">Runs on Azure Static Web Apps + Azure Functions. Numbers are estimates. Check the inputs before you decide.</footer>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,191 @@
+{
+  "name": "New patient management system (document example)",
+  "currency": "USD",
+  "horizonYears": 5,
+  "discountRate": 0.08,
+  "monteCarloRuns": 5000,
+  "assumptions": "Based on the CFO example in the source document. $5M investment, phased rollout, adoption ramps over 2 years.",
+  "economicImpact": {
+    "enabled": true,
+    "indirectMultiplier": 0.5,
+    "inducedMultiplier": 0.3,
+    "localSpendShare": 0.4
+  },
+  "alternatives": [
+    {
+      "id": "alt1",
+      "name": "Phased rollout",
+      "items": [
+        {
+          "label": "System license and implementation",
+          "type": "cost",
+          "category": "financial",
+          "low": 4500000,
+          "base": 5000000,
+          "high": 6000000,
+          "startYear": 0,
+          "endYear": 0,
+          "source": "Historical costs from similar projects"
+        },
+        {
+          "label": "Vendor maintenance",
+          "type": "cost",
+          "category": "financial",
+          "low": 250000,
+          "base": 300000,
+          "high": 400000,
+          "startYear": 1,
+          "endYear": 5,
+          "growth": 0.03,
+          "source": "Vendor projection"
+        },
+        {
+          "label": "Staff training",
+          "type": "cost",
+          "category": "hr",
+          "low": 150000,
+          "base": 250000,
+          "high": 400000,
+          "startYear": 0,
+          "endYear": 1,
+          "source": "HR training cost data"
+        },
+        {
+          "label": "Productivity gains",
+          "type": "benefit",
+          "category": "operational",
+          "low": 1500000,
+          "base": 2300000,
+          "high": 2800000,
+          "startYear": 1,
+          "endYear": 5,
+          "rampYears": 2,
+          "source": "Pilot program metrics"
+        },
+        {
+          "label": "Revenue from patient throughput",
+          "type": "benefit",
+          "category": "market",
+          "low": 1400000,
+          "base": 2200000,
+          "high": 2900000,
+          "startYear": 1,
+          "endYear": 5,
+          "growth": 0.02,
+          "rampYears": 2,
+          "source": "Throughput model"
+        },
+        {
+          "label": "Lower staff turnover",
+          "type": "benefit",
+          "category": "hr",
+          "low": 100000,
+          "base": 250000,
+          "high": 400000,
+          "startYear": 2,
+          "endYear": 5,
+          "source": "HR turnover data"
+        }
+      ],
+      "qualitative": [
+        {
+          "factor": "Patient experience",
+          "weight": 3,
+          "score": 4
+        },
+        {
+          "factor": "Compliance and data security",
+          "weight": 3,
+          "score": 4
+        },
+        {
+          "factor": "Disruption during rollout",
+          "weight": 2,
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "alt2",
+      "name": "Big-bang rollout",
+      "items": [
+        {
+          "label": "System license and implementation",
+          "type": "cost",
+          "category": "financial",
+          "low": 4300000,
+          "base": 4800000,
+          "high": 6500000,
+          "startYear": 0,
+          "endYear": 0,
+          "source": "Vendor quote"
+        },
+        {
+          "label": "Vendor maintenance",
+          "type": "cost",
+          "category": "financial",
+          "low": 250000,
+          "base": 300000,
+          "high": 400000,
+          "startYear": 1,
+          "endYear": 5,
+          "growth": 0.03,
+          "source": "Vendor projection"
+        },
+        {
+          "label": "Staff training",
+          "type": "cost",
+          "category": "hr",
+          "low": 200000,
+          "base": 300000,
+          "high": 500000,
+          "startYear": 0,
+          "endYear": 0,
+          "source": "HR training cost data"
+        },
+        {
+          "label": "Productivity gains",
+          "type": "benefit",
+          "category": "operational",
+          "low": 400000,
+          "base": 1400000,
+          "high": 2400000,
+          "startYear": 1,
+          "endYear": 5,
+          "rampYears": 1,
+          "source": "Pilot program metrics"
+        },
+        {
+          "label": "Revenue from patient throughput",
+          "type": "benefit",
+          "category": "market",
+          "low": 300000,
+          "base": 1300000,
+          "high": 2500000,
+          "startYear": 1,
+          "endYear": 5,
+          "growth": 0.02,
+          "rampYears": 1,
+          "source": "Throughput model"
+        }
+      ],
+      "qualitative": [
+        {
+          "factor": "Patient experience",
+          "weight": 3,
+          "score": 3
+        },
+        {
+          "factor": "Compliance and data security",
+          "weight": 3,
+          "score": 4
+        },
+        {
+          "factor": "Disruption during rollout",
+          "weight": 2,
+          "score": 1
+        }
+      ]
+    }
+  ]
+}

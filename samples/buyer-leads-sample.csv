@@ -1,0 +1,61 @@
+First Name,Last Name,Email,Mobile,Lead Source,Price Range,Timeframe,Mortgage Status,Reason for Moving,Last Activity Date,Showings,Saved Homes,Site Visits,Home to Sell,First Time Buyer,Created,Assigned Agent
+Ruby,Bennett,buyer001@example.com,555-0100,Realtor.com,$650k-$700k,3-6 months,In process,Closer to schools,11/28/2026,0,1,13,Yes,Yes,10/24/2026,Dana
+Sofia,Patel,buyer002@example.com,555-0101,Google Ads,$750k-$800k,3-6 months,Not pre-approved,Lease ending,09/25/2026,0,1,2,Yes,Yes,07/13/2026,Dana
+Ryan,Patel,buyer003@example.com,555-0102,Open House,$300k-$350k,6-12 months,,Upsizing,10/04/2026,0,3,5,Yes,No,08/01/2026,Kara
+Mateo,Ahmed,buyer004@example.com,555-0103,Website,,Just looking,Not started,Downsizing,10/06/2026,0,2,4,No,Yes,07/28/2026,Luis
+Aaliyah,Cooper,buyer005@example.com,555-0104,Website,,ASAP,Pre-approval letter,Divorce,11/28/2026,1,5,10,No,No,09/10/2026,Luis
+Noah,Cooper,buyer006@example.com,555-0105,Instagram,250000,0-3 months,Pre-approved,Divorce,11/26/2026,1,7,9,Yes,No,11/19/2026,Luis
+Lucas,Scott,buyer007@example.com,555-0106,Instagram,"$400,000",0-3 months,Pre-approved,Divorce,11/28/2026,0,7,2,No,No,10/03/2026,Kara
+Sofia,Kim,buyer008@example.com,555-0107,Zillow,,3-6 months,In process,New baby,11/21/2026,2,2,7,No,Yes,09/15/2026,Kara
+Jordan,Bennett,buyer009@example.com,555-0108,Instagram,450000,ASAP,Pre-approval letter,Lease ending,11/28/2026,5,10,21,No,No,07/31/2026,Kara
+Marcus,Nguyen,buyer010@example.com,555-0109,Instagram,$550k-$600k,,In process,Just looking,08/13/2026,0,3,1,No,No,05/24/2026,Dana
+Marcus,Wright,buyer011@example.com,555-0110,Facebook Ads,,30 days,Cash,Relocating for new job,11/29/2026,5,10,8,No,No,09/25/2026,Dana
+Isabel,Walker,buyer012@example.com,555-0111,Google Ads,300000,0-3 months,Pre-approved,Divorce,11/28/2026,3,11,5,No,Yes,09/17/2026,Luis
+Grace,Chen,buyer013@example.com,555-0112,Google Ads,"$400,000",30 days,Pre-approved,New baby,11/26/2026,1,12,16,No,Yes,09/04/2026,Dana
+Nina,Walker,buyer014@example.com,555-0113,Realtor.com,250000,12+ months,In process,Downsizing,07/18/2026,0,2,3,No,No,07/03/2026,Dana
+Nina,Turner,buyer015@example.com,555-0114,Website,$750k-$800k,ASAP,Pre-approved,New baby,11/30/2026,4,1,26,No,No,08/17/2026,Kara
+Isabel,Johnson,buyer016@example.com,555-0115,Zillow,$500k-$550k,12+ months,In process,Just looking,08/28/2026,0,1,0,No,No,05/12/2026,Kara
+Zara,Garcia,buyer017@example.com,555-0116,Google Ads,$650k-$700k,30 days,Pre-approved,New baby,11/30/2026,5,2,13,No,Yes,11/22/2026,Luis
+Maya,Turner,buyer018@example.com,555-0117,Website,"$650,000",0-3 months,Pre-approved,Upsizing,11/19/2026,1,10,18,Yes,Yes,09/07/2026,Dana
+Mei,Garcia,buyer019@example.com,555-0118,Google Ads,,3-6 months,Pre-approved,Growing family,11/10/2026,0,5,21,Yes,Yes,07/15/2026,Kara
+Caleb,Nguyen,buyer020@example.com,555-0119,Facebook Ads,$650k-$700k,0-3 months,Cash,Relocating for new job,11/25/2026,1,9,16,No,No,09/24/2026,Kara
+Owen,Murphy,buyer021@example.com,555-0120,Zillow,"$400,000",3-6 months,,Downsizing,11/07/2026,2,1,12,Yes,No,10/24/2026,Kara
+Jordan,Walker,buyer022@example.com,555-0121,Website,325000,0-3 months,Pre-approved,Closer to schools,11/20/2026,0,7,7,No,No,07/25/2026,Luis
+Omar,Nguyen,buyer023@example.com,555-0122,Website,450000,ASAP,Cash,Divorce,11/27/2026,4,0,10,Yes,No,08/24/2026,Dana
+Mateo,Garcia,buyer024@example.com,555-0123,Zillow,"$300,000",3-6 months,Pre-approved,Investment property,11/13/2026,0,4,1,No,No,08/04/2026,Dana
+Chloe,Nguyen,buyer025@example.com,555-0124,Realtor.com,"$300,000",,Not started,Growing family,07/18/2026,0,0,5,No,No,07/03/2026,Kara
+Ruby,Walker,buyer026@example.com,555-0125,Open House,,Just looking,Not pre-approved,Lease ending,07/28/2026,0,0,4,No,Yes,07/03/2026,Luis
+Tyler,Turner,buyer027@example.com,555-0126,Website,"$400,000",0-3 months,Cash,New baby,11/27/2026,2,4,1,No,Yes,08/21/2026,Kara
+Fatima,Shah,buyer028@example.com,555-0127,Google Ads,,3-6 months,,Divorce,09/20/2026,1,3,4,No,Yes,08/17/2026,Luis
+Isabel,Walker,buyer029@example.com,555-0128,Facebook Ads,,0-3 months,Cash,New baby,12/01/2026,2,0,2,Yes,No,09/11/2026,Dana
+Grace,Ahmed,buyer030@example.com,555-0129,Instagram,,,Not pre-approved,Growing family,10/12/2026,0,2,1,No,No,09/10/2026,Luis
+Ethan,Brooks,buyer031@example.com,555-0130,Zillow,"$650,000",0-3 months,Pre-approval letter,Relocating for new job,11/28/2026,3,1,4,Yes,Yes,10/04/2026,Dana
+Caleb,Ahmed,buyer032@example.com,555-0131,Website,,0-3 months,In process,Upsizing,11/13/2026,0,7,4,No,Yes,11/03/2026,Kara
+Carlos,Brooks,buyer033@example.com,555-0132,Zillow,"$900,000",3-6 months,In process,Growing family,07/15/2026,0,2,0,Yes,No,04/30/2026,Dana
+Fatima,Bennett,buyer034@example.com,555-0133,Zillow,$300k-$350k,,,Investment property,11/21/2026,1,3,2,No,No,10/17/2026,Kara
+Caleb,Patel,buyer035@example.com,555-0134,Open House,550000,,,Divorce,08/16/2026,0,1,0,No,No,07/10/2026,Kara
+Tyler,Garcia,buyer036@example.com,555-0135,Referral,,3-6 months,Not started,Upsizing,10/18/2026,0,3,2,No,No,08/15/2026,Luis
+Tyler,Scott,buyer037@example.com,555-0136,Realtor.com,,Just looking,,Lease ending,07/23/2026,0,1,0,No,Yes,04/14/2026,Kara
+Sofia,Shah,buyer038@example.com,555-0137,Website,400000,0-3 months,In process,Upsizing,11/09/2026,2,7,12,No,Yes,11/04/2026,Luis
+Owen,Ahmed,buyer039@example.com,555-0138,Zillow,$450k-$500k,Just looking,In process,,10/16/2026,1,2,6,Yes,Yes,09/16/2026,Kara
+Grace,Reyes,buyer040@example.com,555-0139,Website,$500k-$550k,0-3 months,Pre-approval letter,New baby,12/01/2026,4,0,8,No,Yes,08/12/2026,Kara
+Zara,Reyes,buyer041@example.com,555-0140,Website,450000,0-3 months,In process,Investment property,11/16/2026,2,12,24,Yes,Yes,08/11/2026,Dana
+Maya,Flores,buyer042@example.com,555-0141,Zillow,,0-3 months,Pre-approved,Growing family,11/25/2026,2,7,13,No,No,10/13/2026,Luis
+Priya,Johnson,buyer043@example.com,555-0142,Referral,,,Not started,Closer to schools,09/21/2026,0,0,1,Yes,Yes,07/21/2026,Luis
+Omar,Chen,buyer044@example.com,555-0143,Facebook Ads,$300k-$350k,,In process,Growing family,10/03/2026,0,1,0,Yes,No,08/07/2026,Kara
+Jordan,Bennett,buyer045@example.com,555-0144,Google Ads,400000,3-6 months,,First home,11/28/2026,1,12,27,No,Yes,10/20/2026,Dana
+Ryan,Shah,buyer046@example.com,555-0145,Zillow,,3-6 months,,Investment property,11/29/2026,0,6,29,Yes,No,10/24/2026,Dana
+Carlos,Flores,buyer047@example.com,555-0146,Website,,3-6 months,In process,Closer to schools,11/26/2026,2,0,25,No,Yes,09/10/2026,Dana
+Ethan,Cooper,buyer048@example.com,555-0147,Realtor.com,300000,12+ months,Not started,Closer to schools,09/18/2026,1,2,1,No,Yes,07/07/2026,Luis
+Aiden,Reyes,buyer049@example.com,555-0148,Referral,"$650,000",Just looking,Not started,Closer to schools,09/20/2026,1,2,0,No,Yes,07/14/2026,Kara
+Logan,Reyes,buyer050@example.com,555-0149,Facebook Ads,350000,Just looking,Not pre-approved,Downsizing,08/05/2026,0,3,1,No,No,04/28/2026,Kara
+Caleb,Lopez,buyer051@example.com,555-0150,Zillow,350000,ASAP,Pre-approved,New baby,11/25/2026,2,9,15,No,Yes,09/19/2026,Luis
+Mei,Kim,buyer052@example.com,555-0151,Facebook Ads,,3-6 months,Not pre-approved,Growing family,08/13/2026,0,0,1,Yes,No,04/16/2026,Kara
+Maya,Lopez,buyer053@example.com,555-0152,Referral,,6-12 months,Not pre-approved,Growing family,08/29/2026,0,3,6,No,No,06/29/2026,Dana
+Lucas,Turner,buyer054@example.com,555-0153,Website,"$300,000",0-3 months,Pre-approved,Relocating for new job,11/29/2026,4,4,26,Yes,Yes,11/18/2026,Kara
+Aiden,Reyes,buyer055@example.com,555-0154,Realtor.com,,3-6 months,In process,Divorce,11/23/2026,1,10,24,Yes,Yes,10/01/2026,Dana
+Omar,Wright,buyer056@example.com,555-0155,Zillow,750000,3-6 months,Pre-approved,Downsizing,11/06/2026,0,11,22,No,No,09/24/2026,Dana
+Zara,Walker,buyer057@example.com,555-0156,Instagram,,6-12 months,Not pre-approved,Downsizing,10/25/2026,1,3,1,Yes,Yes,10/19/2026,Kara
+Ethan,Rivera,buyer058@example.com,555-0157,Facebook Ads,$550k-$600k,3-6 months,In process,Downsizing,11/19/2026,1,2,7,Yes,Yes,08/23/2026,Dana
+Marcus,Garcia,buyer059@example.com,555-0158,Facebook Ads,$300k-$350k,3-6 months,Pre-approved,Growing family,11/16/2026,0,11,14,No,Yes,10/25/2026,Luis
+Grace,Walker,buyer060@example.com,555-0159,Website,400000,3-6 months,In process,New baby,11/08/2026,0,3,14,No,Yes,10/03/2026,Dana
