@@ -221,7 +221,7 @@
 
   function openCba() {
     try { sessionStorage.setItem("cba-import", JSON.stringify(result.automation.cbaPayload)); } catch { /* storage blocked */ }
-    window.location.href = "index.html?from=leads";
+    window.location.href = (window.CBA_PAGE || "index.html") + "#from-leads";
   }
 
   // ------------------------------------------------------------ wire up
@@ -236,6 +236,7 @@
     drop.addEventListener("drop", (e) => { e.preventDefault(); drop.classList.remove("over"); e.dataTransfer.files[0] && readFile(e.dataTransfer.files[0]); });
     $("btnScore").onclick = score;
     $("btnExport").onclick = exportCsv;
+    if (window.CBA_BROWSER_MODE) $("btnExport").hidden = true; // the demo page can't save files
     $("btnOpenCba").onclick = openCba;
     $("segFilter").onclick = (e) => {
       if (e.target.dataset.seg === undefined) return;
@@ -244,6 +245,10 @@
       renderLeads();
     };
     $("search").oninput = (e) => { filter.q = e.target.value; renderLeads(); };
+    // Demo mode: open with the sample leads already scored.
+    if (window.CBA_AUTO_SAMPLE) {
+      loadSample().then(score).then(() => window.scrollTo(0, 0)).catch((err) => ($("fileInfo").textContent = err.message));
+    }
   }
   document.addEventListener("DOMContentLoaded", init);
 })();
