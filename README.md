@@ -163,3 +163,7 @@ See `samples/automation-roi.json`. Each line item:
 - **Monte Carlo** draws each line from a triangle shape (low, likely, high) thousands of times.
 - **Economic impact**: Indirect = PV of costs x local spend share x indirect multiplier. Induced = (PV benefits + indirect) x induced multiplier. These are rough. Use multipliers from your region or industry if you have them.
 - **Verdict**: Strong go = NPV above 0 and 80%+ chance of profit. Go with risk controls = 60%+. Marginal = NPV above 0 but under 60%.
+
+## No-server demo
+
+`frontend/engine.js` is a JavaScript copy of both Python engines. Set `window.CBA_BROWSER_MODE = true` before loading it and every `/api/*` call is answered inside the page, so the tool runs as static files with no backend (good for demos and sales calls). The Python API stays the source of truth for the Azure deployment. Both give the same lead scores on the sample data.

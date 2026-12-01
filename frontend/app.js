@@ -464,6 +464,7 @@
     $("detailPicker").addEventListener("change", (e) => renderDetail(e.target.value));
     $("btnSummary").addEventListener("click", writeSummary);
     $("btnPrint").addEventListener("click", () => window.print());
+    if (window.CBA_BROWSER_MODE) { $("btnPrint").hidden = true; $("btnExport").hidden = true; } // the demo page can't print or save files
     $("templatePicker").addEventListener("change", (e) => { if (e.target.value) loadTemplate(e.target.value); e.target.value = ""; });
     $("btnExport").addEventListener("click", exportJson);
     $("fileImport").addEventListener("change", (e) => e.target.files[0] && importJson(e.target.files[0]));
@@ -487,7 +488,7 @@
 
     // Coming from the Buyer Leads page with a ready-made dollar case?
     let imported = null;
-    if (new URLSearchParams(location.search).get("from") === "leads") {
+    if (location.hash === "#from-leads" || new URLSearchParams(location.search).get("from") === "leads") {
       try { imported = JSON.parse(sessionStorage.getItem("cba-import") || "null"); } catch { imported = null; }
     }
     if (imported) {
