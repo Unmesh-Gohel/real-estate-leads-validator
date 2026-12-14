@@ -163,3 +163,9 @@ See `samples/automation-roi.json`. Each line item:
 - **Monte Carlo** draws each line from a triangle shape (low, likely, high) thousands of times.
 - **Economic impact**: Indirect = PV of costs x local spend share x indirect multiplier. Induced = (PV benefits + indirect) x induced multiplier. These are rough. Use multipliers from your region or industry if you have them.
 - **Verdict**: Strong go = NPV above 0 and 80%+ chance of profit. Go with risk controls = 60%+. Marginal = NPV above 0 but under 60%.
+
+
+---
+
+**Built by [Unmesh Gohel](https://www.linkedin.com/in/unmesh-gohel-496044a0), founder of [Versatile AI](https://www.versatileaisolutions.com).**
+I build AI automation systems for growing businesses. Want something like this for your team? [Book a call](https://www.versatileaisolutions.com).
